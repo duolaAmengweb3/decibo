@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decibo — Support</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+         max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1c1c1e; }
+  h1 { font-size: 32px; }
+  h2 { font-size: 20px; margin-top: 32px; }
+  a { color: #3aa0ff; }
+  details { margin: 12px 0; padding: 10px 14px; background: #eaf5ff; border-radius: 8px; }
+  summary { font-weight: 600; cursor: pointer; }
+</style>
+</head>
+<body>
+<p><a href="index.html">← Back</a></p>
+<h1>Support</h1>
+
+<p>Email <a href="mailto:xxhhuan2022@163.com">xxhhuan2022@163.com</a>. We reply, usually within a day.</p>
+
+<h2>FAQ</h2>
+
+<details>
+<summary>How accurate is Decibo?</summary>
+<p>Decibo targets ±2 dB(A) accuracy with proper calibration, in line with the NIOSH Sound Level Meter app and the IEC 61672 Type 2 specification. Accuracy depends on (1) calibration vs a known reference, (2) microphone quality of your iPhone model, (3) environmental conditions. The built-in calibration wizard handles (1); newer iPhone Pro models help with (2); choosing a representative ambient sample helps with (3).</p>
+</details>
+
+<details>
+<summary>How do I calibrate?</summary>
+<p>Tap Calibrate on the main screen. Two methods: <em>silent-room</em> (Decibo samples 3 seconds in a quiet space and assumes 30 dB SPL) or <em>reference-tone</em> (play a 94 dB SPL reference, e.g. from an SPL calibrator, and Decibo computes the offset). Profiles are named per device and stored locally.</p>
+</details>
+
+<details>
+<summary>What's the difference between A, C, and Z weighting?</summary>
+<p><strong>A-weighted (dBA)</strong> approximates human hearing — used for environmental noise, OSHA, NIOSH, almost all everyday measurements. <strong>C-weighted (dBC)</strong> is flatter at low frequencies — used for peak (Lpeak) and industrial high-level measurements. <strong>Z-weighted (dBZ)</strong> is flat across the spectrum — raw SPL with no weighting.</p>
+</details>
+
+<details>
+<summary>What are LAeq, Lmax, Lpeak, TWA, Dose?</summary>
+<p><strong>LAeq</strong>: equivalent continuous A-weighted level over the measurement period. <strong>Lmax</strong>: maximum A-weighted level during the period. <strong>LCpeak</strong>: C-weighted instantaneous peak. <strong>TWA</strong>: 8-hour time-weighted average — the OSHA/NIOSH single-number exposure metric. <strong>Dose</strong>: percentage of permissible daily exposure (100% = at the limit; over 100% = over-exposure).</p>
+</details>
+
+<details>
+<summary>Why does Decibo warn me about Bluetooth audio?</summary>
+<p>iOS may route the microphone through your AirPods, hearing aids, or other Bluetooth audio devices instead of the iPhone built-in mic. The frequency response of those devices doesn't match the IEC 61672 mic specification, so readings will be wrong. Tap the warning banner and Decibo forces the iPhone built-in mic.</p>
+</details>
+
+<details>
+<summary>Why does Decibo need the microphone?</summary>
+<p>To measure environmental sound levels in real time. The audio is processed frame-by-frame and never recorded. See <a href="privacy.html">Privacy Policy</a> for details.</p>
+</details>
+
+<details>
+<summary>How do I export a session as PDF or CSV?</summary>
+<p>Settings → Saved sessions → tap a session → Export PDF or Export CSV. The PDF is a one-page report with metrics, time-series chart, and threshold line. CSV is raw time-stamped dB samples for spreadsheet import.</p>
+</details>
+
+<details>
+<summary>How do I restore Pro on a new iPhone?</summary>
+<p>Settings → Restore Purchases. As long as you're signed into the same Apple ID, Pro will unlock automatically.</p>
+</details>
+
+<details>
+<summary>I want a refund.</summary>
+<p>Apple handles refunds, not us. Go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>, sign in, and request a refund. Apple usually approves these for legitimate cases. If something specifically is wrong with the app, please email us first — we'd rather fix it.</p>
+</details>
+
+<details>
+<summary>Is Decibo a medical device?</summary>
+<p>No. Decibo is a general-purpose environmental and occupational noise meter. It is not for clinical hearing-loss diagnosis, audiology, or medical assessment. For hearing concerns, consult a qualified audiologist or hearing-care professional. For OSHA-regulated workplaces requiring legal compliance documentation, use a calibrated Type 1 sound level meter and follow your jurisdiction's procedure.</p>
+</details>
+
+<details>
+<summary>Can I use Decibo on Apple Watch?</summary>
+<p>Decibo's primary measurement runs on iPhone (AVAudioEngine on the iPhone microphone). A future update may add a Watch companion that displays the iPhone reading remotely.</p>
+</details>
+
+<h2>Bug reports</h2>
+<p>Include your iOS version, iPhone model, and a description of what happened. Email <a href="mailto:xxhhuan2022@163.com">xxhhuan2022@163.com</a>.</p>
+
+</body>
+</html>
